@@ -10,6 +10,7 @@
 
 <a href="https://x.com/m18ad_"><img src="./assets/social-x.svg?v=3" height="40" alt="X"></a>
 <a href="https://github.com/m18ad"><img src="./assets/social-github.svg?v=3" height="40" alt="GitHub"></a>
+<a href="https://t.me/m_18ad"><img src="./assets/social-telegram.svg?v=3" height="40" alt="Telegram"></a>
 <a href="https://m18ad.vercel.app"><img src="./assets/social-portfolio.svg?v=3" height="40" alt="Portfolio"></a>
 <a href="https://ignara.vercel.app"><img src="./assets/social-ignara.svg?v=3" height="40" alt="Ignara"></a>
 <a href="mailto:michealadesomoju6@gmail.com"><img src="./assets/social-email.svg?v=3" height="40" alt="Email"></a>
