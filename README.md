@@ -42,5 +42,3 @@
 | [**Ignara**](https://ignara.vercel.app) | My main startup. An AI operating system for solopreneurs. |
 | [**Snapjoy Muse**](https://github.com/m18ad/snapjoy-muse) | TypeScript, React and TanStack Start. |
 | **CULTSP** | A trading agent. Work in progress. |
-
-<sub>The dashboard, stats and activity graph above are SVG files in `assets/`. A GitHub Action refreshes the stats and the graph every 6 hours straight from the GitHub API, so nothing depends on an outside image service.</sub>
